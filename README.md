@@ -1,4 +1,8 @@
 # make-it-a-quote-tg
+
+> [!WARNING]
+> 本项目已归档，不再维护。试试 [LyoSU/quote-bot](https://github.com/LyoSU/quote-bot) 吧！
+
 一个把被你回复的消息变成图片的 Bot
 
 效果图:  
